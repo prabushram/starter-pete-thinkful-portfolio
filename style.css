@@ -6,6 +6,7 @@ body {
   color: #003049;
   font-family: "Source Sans Pro", Tahoma, Geneva, Verdana, sans-serif;
   padding: 40px;
+  font-size: 14px;
 }
 
 /* Headings */
@@ -33,7 +34,7 @@ article {
 }
 
 article div {
-  text-align: center;
+/*  text-align: center; */
   width: 100%;
 }
 
@@ -58,13 +59,19 @@ nav a {
 /* Images */
 img {
   width: 100%;
-  max-width: 200px;
+ /* max-width:fit-content; */
   height: auto;
+}
+
+.image-frame2{
+  height: 235px;
 }
 
 .image-circle {
   border: 2px solid #003049;
-  border-radius: 50%;
+  height: auto;
+  border-radius: 100%;
+  max-width: 200px;
 }
 
 /* Footer */
@@ -76,3 +83,47 @@ footer {
 hr {
   border: 1px solid black;
 }
+
+
+/* --- Groups & Items --- */
+.site-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.about-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-frame{
+ display:flex;
+ align-content: center;
+ justify-content:flex-end;
+ margin-right: 50px;
+}
+
+.about-frame {
+  display:flex;
+  flex-direction:column;
+  align-content: left;
+}
+
+.portfolio-group {
+  display:flex;
+  flex-direction: row;
+  justify-content:space-around;
+  align-items: flex-start;
+  align-content: center;
+  text-align: center;
+}
+
+.portfolio-item {
+  display:flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 5px;
+ }
